@@ -1,6 +1,29 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a></div>
 <h1>重疊分析</h1>
+<h2>策9替換分析 S34.1 → S40.2（2026-12-01，維持十一策略）</h2>
+<img src="assets/overlap/eleven_s40_cum_20261201.png?v=d2089138" alt="策9替換 S34.1→S40.2 損益比較（維持十一策略）">
+<img src="assets/overlap/eleven_s40_corr_20261201.png?v=a7d272c8" alt="策9替換 S34.1→S40.2 Pearson 相關性">
+<p><b>已完成策9「S34.1 → S40.2」替換分析，維持十一策略。結果：1口小幅改善，2口反而變差，回撤均未改善。</b></p>
+<div class="tblscroll"><table><tr><th>期間</th><th>每方向上限</th><th>替換前 → 替換後淨利 USD</th><th>增量</th><th>日結MDD</th></tr>
+<tr><td>原OOS</td><td>1口</td><td>334,950 → 337,088</td><td>+2,138</td><td>14,388，不變</td></tr>
+<tr><td>原OOS</td><td>2口</td><td>473,021 → 462,991</td><td>−10,030</td><td>16,846，不變</td></tr>
+<tr><td>二考</td><td>1口</td><td>33,557 → 33,557</td><td>0</td><td>4,824，不變</td></tr>
+<tr><td>二考</td><td>2口</td><td>49,148 → 48,636</td><td>−512</td><td>3,381，不變</td></tr>
+</table></div>
+<p>原OOS的策9接納情況：</p>
+<div class="tblscroll"><table><tr><th>上限</th><th>原S34.1 接納／跳過</th><th>新S40.2 接納／跳過</th></tr>
+<tr><td>1口</td><td>16／116筆</td><td>14／108筆</td></tr>
+<tr><td>2口</td><td>77／55筆</td><td>72／50筆</td></tr>
+</table></div>
+<p><b>2口少賺10,030美元的來源：</b></p>
+<ul>
+<li>策9接納淨利：21,269 → 17,269，<b>少4,000</b>。</li>
+<li>改變持倉占用後，M3.02少賺 <b>4,822</b>、S39.2少賺 <b>1,208</b>。</li>
+<li>S40.2與剩餘策略相關最高仍是 <b>evo4x：0.575</b>，換掉S34.1沒有消除這部分重疊。</li>
+</ul>
+<p><b>若以共用2口為主，這次歷史結果沒有支持替換能改善組合。</b> 共用1口雖多賺2,138，但接納少、MDD未改善，效益有限。</p>
+<p>本次為研究模擬，未操作MC2；未套實盤熔斷，MDD不含浮虧。二考沿用既有口徑，FOTT.2來源標註衝突仍待釐清。</p>
 <h2>十一策略（2026-11-30，策8換入p4r96.S39.2；紙單s27.3排除）</h2>
 <img src="assets/overlap/eleven_cum_20261130.png?v=0f5e27e4" alt="十策→十一策（策8換入 p4r96.S39.2）損益比較">
 <img src="assets/overlap/eleven_corr_20261130.png?v=867ae4a6" alt="十一策略 Pearson 相關性">
