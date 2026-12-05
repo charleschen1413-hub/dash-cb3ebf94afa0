@@ -1,6 +1,25 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a>｜<a href="gemini_1.html">MC2上線決選(包含evo)</a>｜<a href="gemini_2.html">策略開發新制:10y tick</a></div>
 <h1>重疊分析</h1>
+<h2>策12 空槽加入分析 P2B15_S092.1（2026-12-05，十一策→十二策）</h2>
+<img src="assets/overlap/twelve_s092_cum_20261205.png?v=b24cac51" alt="策12 空槽加入 P2B15_S092.1 損益比較（十一策→十二策）">
+<img src="assets/overlap/twelve_s092_corr_20261205.png?v=3b903c70" alt="策12 空槽加入 P2B15_S092.1 Pearson 相關性（十一策→十二策）">
+<p>加入 P2B15_S092.1 後，這次回測以共用每方向 2 口的改善較明顯：淨利增加，日結回撤也降低。 維持策9為 S40.2，新策略按策12順位計算。</p>
+<div class="tblscroll"><table><tr><th>期間</th><th>每方向上限</th><th>十一策 → 十二策淨利</th><th>增量</th><th>日結 MDD 變化</th></tr>
+<tr><td>原 OOS</td><td>1口</td><td>$337,088 → $384,877</td><td>+$47,789</td><td>$14,388 → $18,786</td></tr>
+<tr><td>原 OOS</td><td>2口</td><td>$462,991 → $521,896</td><td>+$58,905</td><td>$16,846 → $15,315</td></tr>
+<tr><td>二考</td><td>1口</td><td>$33,557 → $38,372</td><td>+$4,815</td><td>$4,824 → $5,494</td></tr>
+<tr><td>二考</td><td>2口</td><td>$48,636 → $54,190</td><td>+$5,554</td><td>$3,381 → $3,304</td></tr>
+</table></div>
+<p>相關性與跳過分析：</p>
+<ul>
+<li>S092.1 與現行十一策的原 OOS 日損益相關係數介於 −0.035～＋0.071，此期間重複程度低。</li>
+<li><b>共用1口：</b>385筆接納278筆、跳過107筆，接納率 72.2%。</li>
+<li><b>共用2口：</b>接納370筆、跳過15筆，接納率 96.1%；新策略貢獻 $58,455，原十一策因接納變動增加 $450，合計增加 $58,905。</li>
+<li>二考共用2口，新策略 24筆全部接納，但擠掉部分原策略收益，因此組合增量低於單支淨利。</li>
+</ul>
+<p>資格仍須分開看：它是研究 A 通過，但完整上架審核仍卡在 OOS PSR p＝0.0101495，高於0.01。 組合回測改善不會自動消除這項未過條件。</p>
+<p>本次為凍結逐筆的限倉模擬，按槽位優先、拒單不排隊；未模擬實盤保險絲或浮動回撤。二考沿用既有十一策資料，未重新逐支核驗全部 Bento 來源。</p>
 <h2>策9替換分析 S34.1 → S40.2（2026-12-01，維持十一策略）</h2>
 <img src="assets/overlap/eleven_s40_cum_20261201.png?v=d2089138" alt="策9替換 S34.1→S40.2 損益比較（維持十一策略）">
 <img src="assets/overlap/eleven_s40_corr_20261201.png?v=a7d272c8" alt="策9替換 S34.1→S40.2 Pearson 相關性">
