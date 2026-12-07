@@ -1,6 +1,24 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a>｜<a href="gemini_1.html">MC2上線決選(包含evo)</a>｜<a href="gemini_2.html">策略開發新制:10y tick</a></div>
 <h1>重疊分析</h1>
+<h2 id="s103-20261207">十二策｜策12 S092.1 → S103.1 替換分析（12/07）</h2>
+<img src="assets/overlap/twelve_s103_cum_20261207.png?v=181d1349" alt="十二策｜策12 S092.1 → S103.1 累計淨利（原OOS／二考 × 1口／2口）">
+<img src="assets/overlap/twelve_s103_corr_20261207.png?v=27b61cee" alt="十二策略每日已實現淨損益 Pearson 相關性（策12換入 S103.1）">
+<p><b>策12改成 S103.1 後，共用2口增加獲利，但原 OOS 回撤也變大；不是全面優於 S092.1。</b> 其餘11策與順位維持不變。</p>
+<div class="tblscroll"><table><tr><th>期間</th><th>每方向上限</th><th>替換前 → 替換後淨利</th><th>增量</th><th>日結 MDD 變化</th></tr>
+<tr><td>原 OOS</td><td>1口</td><td>$384,877 → $384,823</td><td><b>−$54</b></td><td>$18,786 → $19,626</td></tr>
+<tr><td>原 OOS</td><td>2口</td><td>$521,896 → $528,934</td><td><b>+$7,038</b></td><td>$15,315 → $17,487</td></tr>
+<tr><td>二考</td><td>1口</td><td>$38,372 → $41,303</td><td><b>+$2,931</b></td><td>$5,494 → $5,189</td></tr>
+<tr><td>二考</td><td>2口</td><td>$54,190 → $57,508</td><td><b>+$3,318</b></td><td>$3,304 → $2,999</td></tr>
+</table></div>
+<p><b>重疊與跳過的關鍵：</b></p>
+<ul>
+<li>原 OOS 共用1口：S103.1 接納 <b>268筆、跳過103筆</b>。策12自身多賺 $5,695，但其他11策少賺 $5,749，幾乎完全抵銷。</li>
+<li>原 OOS 共用2口：接納 <b>356筆、跳過15筆，接納率96.0%</b>。策12自身多賺 $10,572，其他11策少賺 $3,534，最後組合增加 <b>$7,038</b>。</li>
+<li>S103.1 與其餘11策的不限倉日損益相關係數介於 <b>−0.008～＋0.068</b>。相關性低，仍可能因持倉時間重疊而搶額度。</li>
+</ul>
+<p><b>這次數據支持的判斷：1口沒有明顯替換效益；2口是增加收益、同時增加原 OOS 回撤的取捨。</b> 二考兩種口數均改善，但只有25個交易日，不能蓋過較長 OOS 的風險結果。</p>
+<p>沿用凍結逐筆與槽位優先規則，未套實盤熔斷、未計浮虧；二考其餘11策沿用既有資料，FOTT.2 的 Bento 來源標註衝突仍待釐清。</p>
 <h2>策12 空槽加入分析 P2B15_S092.1（2026-12-05，十一策→十二策）</h2>
 <img src="assets/overlap/twelve_s092_cum_20261205.png?v=b24cac51" alt="策12 空槽加入 P2B15_S092.1 損益比較（十一策→十二策）">
 <img src="assets/overlap/twelve_s092_corr_20261205.png?v=3b903c70" alt="策12 空槽加入 P2B15_S092.1 Pearson 相關性（十一策→十二策）">
