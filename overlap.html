@@ -1,6 +1,25 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a>｜<a href="gemini_1.html">MC2上線決選(包含evo)</a>｜<a href="gemini_2.html">策略開發新制:10y tick</a></div>
 <h1>重疊分析</h1>
+<h2 id="s56-20261212">十一策 → 十二策｜第10加入 p4r96.S56.2（第5保留 S55.1）（12/12）</h2>
+<img src="assets/overlap/twelve_s56_2_cum_20261212.png?v=4e43030e" alt="十一策 → 十二策｜第10加入 p4r96.S56.2 累計淨利（原OOS／二考 × 1口／2口）">
+<img src="assets/overlap/twelve_s56_2_corr_20261212.png?v=e1d5b8fb" alt="十二策略每日已實現淨損益 Pearson 相關性（策10加入 p4r96.S56.2）">
+<p><b>策10加入 S56.2、策5保留 S55.1，恢復12策。這次回測增加淨利，日結回撤沒有增加。</b> 比較基準是上一版「策10空置」的11策。</p>
+<div class="tblscroll"><table><tr><th>期間</th><th>每方向上限</th><th>原11策 → 新12策淨利</th><th>增量</th><th>日結 MDD</th></tr>
+<tr><td>原 OOS</td><td>1口</td><td>$375,636 → $393,176</td><td><b>+$17,540</b></td><td>$19,892 → $19,570</td></tr>
+<tr><td>原 OOS</td><td>2口</td><td>$486,577 → $505,676</td><td><b>+$19,099</b></td><td>$17,749，不變</td></tr>
+<tr><td>二考</td><td>1口</td><td>$41,182 → $43,080</td><td><b>+$1,898</b></td><td>$8,540，不變</td></tr>
+<tr><td>二考</td><td>2口</td><td>$47,691 → $49,589</td><td><b>+$1,898</b></td><td>$7,868，不變</td></tr>
+</table></div>
+<p><b>重疊與跳過：</b></p>
+<ul>
+<li><b>原 OOS共用2口：52筆全部接納，沒有排擠其他策略。</b> S56.2的 $19,099完整加入組合。</li>
+<li>原 OOS共用1口：接納47筆、跳過5筆；自身貢獻 $18,904，但使 S010少賺 $1,364，組合淨增 $17,540。</li>
+<li>二考兩種口數均4筆全收，沒有排擠其他策略；<b>樣本僅4筆</b>。</li>
+</ul>
+<p><b>原 OOS日損益相關性：</b>與 S55.1為 <b>0.026</b>；最高是 evo4x.slice01.1的 <b>0.226</b>，其次 S010的 <b>0.199</b>。這段期間與現有組合重複程度不高。</p>
+<p>新12策歷史接納頻率：<b>1口日均3.47筆／每5交易日17.35筆；2口日均4.65筆／每5交易日23.25筆。</b></p>
+<p>口徑：共同377日切片為52筆；二考補帳與原報告4筆、+$1,898一致。未套實盤保險絲、未計浮虧，未操作MC2；既有FOTT.2二考來源標註衝突仍未釐清。</p>
 <h2 id="s55-20261212">十二策 → 十一策｜關策10、第5換入 S55.1（12/12）</h2>
 <img src="assets/overlap/eleven_s55_cum_20261212.png?v=ccdb8ad0" alt="十二策 → 十一策｜關策10、第5換入 S55.1 累計淨利（原OOS／二考 × 1口／2口）">
 <img src="assets/overlap/eleven_s55_corr_20261212.png?v=d9899d1d" alt="十一策略每日已實現淨損益 Pearson 相關性（策5換入 p4r96.S55.1、策10停用）">
