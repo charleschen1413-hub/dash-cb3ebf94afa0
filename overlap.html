@@ -1,6 +1,36 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a>｜<a href="gemini_1.html">MC2上線決選(包含evo)</a>｜<a href="gemini_2.html">策略開發新制:10y tick</a></div>
 <h1>重疊分析</h1>
+<h2 id="p1v2r56-20261214">12/14 P1V2R56_S000.1（key e8c88c7d53d7）vs 現行12策｜決議替換策3，原策3 → 策14紙單</h2>
+<!-- expectation-oos: adopted=替換策3; 1口=437714（取自累計圖 原OOS 每方向共用1口「假設替換策3 evo4x +437,714」）；2口=552020 -->
+<img src="assets/overlap/p1v2r56_cum_20261214.png?v=f92c9e45" alt="P1V2R56_S000.1｜現行12策・假設追加・假設替換策3 累計已實現淨利（原OOS／二考 × 1口／2口）">
+<img src="assets/overlap/p1v2r56_corr_20261214.png?v=f95c062d" alt="共同十三策略每日已實現淨損益 Pearson 相關性（P1V2R56_S000.1假設最後順位加入）">
+<p>P1V2R56_S000.1（e8c88c7d53d7 我想要跟現行12策略做你你專門.我想根據相關性 探討是放紙單備用或是其他尚架方案</p>
+<p>它有分散價值，值得紙單備用；若之後取得上架資格，可優先驗證「共用2口、替換策3 evo4x」的方案。 現在還不能只憑低相關就判定應上實單。</p>
+<p>已核對指定 key e8c88c7d53d7：研究A，但目前完整終審仍是 BLOCKED：PSR p＝0.010577＞0.01，未找到個別放行紀錄。</p>
+<p><b>相關性與重疊</b></p>
+<ul>
+<li>與現行12策的原 OOS日損益相關係數為 −0.010～＋0.097，沒有高度重複的策略。</li>
+<li>最高是 s27.1 0.097；與 S55.1 0.051、S56.2 −0.010。</li>
+<li>同向持倉重疊最多的是 B1.04：新策略71筆中32筆曾與它同向持倉，重疊時間占新策略持倉時間 14.6%。低日損益相關仍可能搶額度。</li>
+</ul>
+<p>假設保留12策，再把它放最後順位加入：</p>
+<div class="tblscroll"><table><tr><th>期間</th><th>每方向上限</th><th>組合淨利變化</th><th>日結 MDD變化</th><th>新策略接納／跳過</th></tr>
+<tr><td>原 OOS</td><td>1口</td><td>+$44,378</td><td>$19,570 → $19,531</td><td>56／15</td></tr>
+<tr><td>原 OOS</td><td>2口</td><td>+$49,076</td><td>$17,749，不變</td><td>69／2</td></tr>
+<tr><td>二考</td><td>1口</td><td>−$1,401</td><td>$8,540，不變</td><td>3／2</td></tr>
+<tr><td>二考</td><td>2口</td><td>+$2,934</td><td>$7,868，不變</td><td>4／1</td></tr>
+</table></div>
+<p>二考1口的問題很具體：+$3,872、+$4,277兩筆獲利單被擋掉，留下3筆合計−$1,689。 所以不能拿單支二考+$6,460直接當作組合增益。「第13順位」只是研究假設，不代表MC2有第13槽。</p>
+<p>我也逐一算了12個槽位的替換情境。共用2口，替換策3 evo4x 的歷史結果較突出：</p>
+<div class="tblscroll"><table><tr><th>期間</th><th>現行12策 → 替換後</th><th>淨利增量</th><th>日結 MDD</th></tr>
+<tr><td>原 OOS</td><td>$505,676 → $552,020</td><td><b>+$46,344</b></td><td>$17,749 → $16,164</td></tr>
+<tr><td>二考</td><td>$49,589 → $52,163</td><td><b>+$2,574</b></td><td>$7,868，不變</td></tr>
+</table></div>
+<p>但共用1口時，替換策3的二考仍少賺 $1,759。這是同批歷史資料的事後比較，二考也只有5筆，適合列為待驗證方案，尚不足以直接換掉策3。</p>
+<p>因此目前的研究處置是：先紙單備用，重點記錄它遇到實單占額時會錯過哪些交易；後續優先驗證2口替換策3，而非因為低相關就直接追加實單。</p>
+<p>未修改MC2。模擬未套實盤保險絲或浮虧；既有FOTT.2二考來源標註衝突，以及候選PCR歷史可得性代理的限制，均保留揭露。</p>
+<p><b>決議（Charles 12/14）：P1V2R56_S000.1 替換策3；原策3 改到策14 紙單觀察。待 MC2 確認上線。</b></p>
 <h2 id="s56-20261212">十一策 → 十二策｜第10加入 p4r96.S56.2（第5保留 S55.1）（12/12）</h2>
 <img src="assets/overlap/twelve_s56_2_cum_20261212.png?v=4e43030e" alt="十一策 → 十二策｜第10加入 p4r96.S56.2 累計淨利（原OOS／二考 × 1口／2口）">
 <img src="assets/overlap/twelve_s56_2_corr_20261212.png?v=e1d5b8fb" alt="十二策略每日已實現淨損益 Pearson 相關性（策10加入 p4r96.S56.2）">
