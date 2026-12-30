@@ -1,6 +1,26 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <div class="nav"><a href="index.html">盤後儀表板</a>｜<a href="v33_top3.html">NQ 英雄榜</a>｜<a href="overlap.html">重疊分析</a>｜<a href="rookies.html">潛力新秀</a>｜<a href="expect.html">四正式+三特例 期望值</a>｜<a href="gemini_1.html">MC2上線決選(包含evo)</a>｜<a href="gemini_2.html">策略開發新制:10y tick</a>｜<a href="strategy_board.html">策略總表</a></div>
 <h1>重疊分析</h1>
+<h2 id="eleven-20261230">12/30 現行11策略（策3空槽）正式分析</h2>
+<img src="assets/overlap/eleven_skip_table_20261230.png?v=addd2822" alt="現行11策略｜原OOS接納與跳過｜單位USD">
+<img src="assets/overlap/eleven_corr_20261230.png?v=aeb49be3" alt="現行11策略日損益 Pearson 相關性｜策3空槽">
+<img src="assets/overlap/eleven_cum_20261230.png?v=9af79db3" alt="現行11策略｜策3空槽｜2026-12-30正式分析">
+<p>現行11策正式分析完成：策3空槽，不含S000.1、evo4x及任何紙單。 相關性與限倉接納帳均重新計算。</p>
+<div class="tblscroll"><table style="white-space:nowrap"><tr><th>期間</th><th>每方向上限</th><th>淨利 USD</th><th>日結MDD</th><th>接納／跳過</th><th>日均／週均筆數¹</th></tr>
+<tr><td>原OOS</td><td>1口</td><td>371,195</td><td>12,833</td><td>1,270／508</td><td>3.37／16.84</td></tr>
+<tr><td>原OOS</td><td>2口</td><td>467,059</td><td>15,933</td><td>1,632／146</td><td>4.33／21.64</td></tr>
+<tr><td>二考＊</td><td>1口</td><td>41,734</td><td>8,462</td><td>112／44</td><td>4.48／22.40</td></tr>
+<tr><td>二考＊</td><td>2口</td><td>51,068</td><td>7,357</td><td>139／17</td><td>5.56／27.80</td></tr>
+</table></div>
+<p>主要發現：</p>
+<ul>
+<li>原OOS從1口增加至2口，多賺$95,864，但日結MDD增加$3,100。</li>
+<li>最大相關仍是 S40.2／S62.4：原始0.679，限2口後0.517。</li>
+<li>S62.4在1口下只接納7／132筆；限倉後相關降至0.007，主要伴隨大量跳過，不能解讀成兩支訊號互補。</li>
+<li>全組原OOS跳過交易淨利：1口 $147,741、2口 $51,877。這是未接納交易的損益合計，不是額外費用。</li>
+</ul>
+<p>¹ 週均按5個交易日折算；一筆為完整往返交易。原OOS為2025/3/24～2026/9/4，二考為2026/9/14～10/16。</p>
+<p>＊二考沿用既有帳本，FOTT.2來源標註衝突仍待釐清。以上為歷史接納模擬，未套實盤熔斷，MDD不含浮虧。</p>
 <h2 id="s624-20261216">12/16 策11 加入 S62.4 十二策分析</h2>
 <p>Charles 12/16：10:42 因重疊性暫緩並 live off；10:45 收回結論（目前共用1口），10:46 策11 S62.4 重新 live on。</p>
 <img src="assets/overlap/twelve_s624_cum_20261216.png?v=61a4fe9a" alt="策11加入 S62.4｜11策 → 12策 累計已實現淨利（原OOS／二考 × 1口／2口）">
