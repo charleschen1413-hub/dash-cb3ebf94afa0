@@ -1,6 +1,24 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>重疊分析</title><style>body{font-family:system-ui;max-width:1100px;margin:24px auto;padding:0 16px;color:#17374d;line-height:1.6}img{max-width:100%;display:block;margin:14px 0}table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin:8px 0 16px}.tblscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;margin:8px 0 16px}.tblscroll table{margin:0;white-space:nowrap}th,td{border:1px solid #becddb;padding:6px 10px;text-align:right}th{background:#17374d;color:#fff}td:first-child{text-align:left}.nav a{color:#1a6fc4}h3{margin-top:22px}</style>
 <style id="site-nav-mobile">@media(max-width:600px){div.site-main-nav,div.nav{font-size:min(13px,3.08vw);white-space:nowrap;overflow-x:auto;letter-spacing:0}div.site-main-nav a,div.nav a{white-space:nowrap}}</style><div class="nav site-main-nav"><a href="index.html">盤後儀表板</a>｜<a href="overlap.html" style="font-weight:700;text-decoration:underline" aria-current="page">重疊分析</a>｜<a href="strategy_board.html">策略總表</a>｜<a href="relics.html">歷史遺跡</a>｜<a href="gemini.html">gemini對話</a>｜<a href="archive.html">舊</a></div>
 <h1>重疊分析</h1>
+<h2 id="twelve-s026-20270102">策3替換 S86.9 → P1V2R56_S026.1｜12策略（2027-01-02）</h2>
+<img src="assets/overlap/twelve_s026_corr_20270102.png?v=9dc3bcde" alt="十二策略日損益相關性｜策3 S86.9 → P1V2R56_S026.1">
+<img src="assets/overlap/twelve_s026_cum_20270102.png?v=4bd2eff0" alt="十二策略累計已實現淨利｜策3 S86.9 → P1V2R56_S026.1">
+<p>已完成：策3由 S86.9 換成 P1V2R56_S026.1，其餘11策不變。歷史結果顯示，換入後相關性較低，共用1口、2口的組合損益均改善。</p>
+<div class="tblscroll"><table style="white-space:nowrap"><tr><th>期間</th><th>每方向上限</th><th>替換前 → 後淨利 USD</th><th>增量</th><th>日結MDD前 → 後</th></tr>
+<tr><td>原OOS</td><td>1口</td><td>375,574 → 398,930</td><td>+23,356</td><td>12,533 → 11,447</td></tr>
+<tr><td>原OOS</td><td>2口</td><td>475,624 → 536,456</td><td>+60,832</td><td>19,268 → 15,933</td></tr>
+<tr><td>二考＊</td><td>1口</td><td>37,361 → 44,689</td><td>+7,328</td><td>8,462 → 8,462</td></tr>
+<tr><td>二考＊</td><td>2口</td><td>47,177 → 59,331</td><td>+12,154</td><td>7,917 → 7,357</td></tr>
+</table></div>
+<ul>
+<li><strong>相關性：</strong>S026.1與其餘11策原始日損益相關係數為 0.005～0.111，最高是S56.2。原組合的S40.2／S62.4仍較高，為 0.679。</li>
+<li><strong>跳過分析：</strong>S026.1原OOS共209筆；1口接納138、跳過71；2口接納199、跳過10。2口下跳過的是合計虧損 $2,750 的交易。</li>
+<li><strong>改善來源：</strong>2口下，策3接納淨利增加 $31,834，其他11策合計增加 $28,998。</li>
+<li><strong>全組合歷史頻率：</strong>原OOS共用2口，平均每日 4.76筆、每5交易日 23.78筆。</li>
+</ul>
+<p>低相關不等於低風險：S026.1自身原OOS最大單筆虧損 $9,438，二考日結MDD $10,395；以上未套用實盤熔斷。</p>
+<p>＊二考沿用其餘策略既有帳；FOTT.2的Bento／混源標註仍待釐清，因此二考比較暫定。這是歷史接納模擬，非MC2成交重播。</p>
 <h2 id="eleven-20261230">12/30 現行11策略（策3空槽）正式分析</h2>
 <img src="assets/overlap/eleven_skip_table_20261230.png?v=addd2822" alt="現行11策略｜原OOS接納與跳過｜單位USD">
 <img src="assets/overlap/eleven_corr_20261230.png?v=aeb49be3" alt="現行11策略日損益 Pearson 相關性｜策3空槽">
